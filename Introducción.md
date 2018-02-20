@@ -1,0 +1,1 @@
+Bienvenido a la wiki de este pequeño proyecto de prácticas de empresa para la Universidad de Jaén. En esta página voy a ir actualizando mis avances tanto de investigación como prácticos sobre la implementación de reconocimiento de voz en una inteligencia artificial
